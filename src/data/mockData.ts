@@ -17,9 +17,9 @@ import {
   AuditLog
 } from '../types';
 
-const smartwatchImg = '/images/catalog_smartwatch_1790528118596.jpg';
-const earbudsImg = '/images/catalog_earbuds_1790528130465.jpg';
-const backpackImg = '/images/catalog_backpack_1790528141756.jpg';
+const smartwatchImg = 'https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=800&q=80&auto=format&fit=crop';
+const earbudsImg = 'https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=800&q=80&auto=format&fit=crop';
+const backpackImg = 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&q=80&auto=format&fit=crop';
 
 export const initialWorkspaces: Workspace[] = [
   {
