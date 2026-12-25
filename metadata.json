@@ -1,0 +1,6 @@
+{
+  "name": "OmniFlow - WhatsApp Business Automation Platform",
+  "description": "Enterprise-grade multi-tenant WhatsApp Business Automation platform featuring shared team inbox, visual chatbot builder, Meta broadcast campaigns, AI Copilot, catalog CRM, and super admin operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
